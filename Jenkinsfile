@@ -14,6 +14,9 @@ pipeline {
             }
         }
         
+
+
+
         stage('Setup Dependencies') {
             steps {
                 sh '''
@@ -30,6 +33,8 @@ pipeline {
             }
         }
 
+
+
         stage('Code Compile & Syntax Check') {
             steps {
                 sh '''
@@ -39,6 +44,8 @@ pipeline {
                 '''
             }
         }
+
+        
         
         // This is a placeholder for actual deployment
         stage('Deploy (Mock)') {
